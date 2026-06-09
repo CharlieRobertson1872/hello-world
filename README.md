@@ -8,7 +8,7 @@ A simple Python greeter to say hello.
 python greet.py
 ```
 
-## Exampl output
+## Example output
 
 ```
 Hello, world!
